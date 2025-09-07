@@ -1,0 +1,5 @@
+package com.feroz.firebase_test
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()

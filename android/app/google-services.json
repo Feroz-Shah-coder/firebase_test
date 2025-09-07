@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "585233218117",
+    "project_id": "fir-test-c75fc",
+    "storage_bucket": "fir-test-c75fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:585233218117:android:d92a3eaf534899a5a2812c",
+        "android_client_info": {
+          "package_name": "com.feroz.firebase_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDE2K11FQ-w_-yYnL1Ab9NSveQENLjQx8E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
